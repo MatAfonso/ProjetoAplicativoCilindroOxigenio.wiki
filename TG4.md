@@ -1,3 +1,3 @@
 #### Fluxo Alternativo - Reabastecimento do Galão
 
-![image](https://user-images.githubusercontent.com/84944531/233872079-c95829f9-36b8-4a48-b595-f87242f00768.png)
+![image](https://user-images.githubusercontent.com/84944531/233872487-b6d21d9a-3cfe-440d-9736-db28dd5c8c0d.png)
